@@ -8,7 +8,7 @@ The project is centered on **interactive data exploration and business-oriented 
 
 ## 📊 Dashboard Overview
 
-[img]https://i.imgur.com/5NCVFm2.png[/img]
+![Tableau Dashboard – Easy Loans](https://i.imgur.com/5NCVFm2.png)
 
 The dashboard provides a consolidated view of loan operations, combining **high-level KPIs** with interactive visualizations that allow users to explore the data by country, date range, and loan amount.
 
